@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4682b4;
+  --color-background-light: #f6f7f8;
+  --color-background-dark: #111318;
+  --color-neutral-dark: #1a1d23;
+  --color-divider: #2c3135;
+
+  --font-display: "Inter", sans-serif;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #111318;
+  color: #f1f5f9;
+}
+
+.grid-guide {
+  background-image: linear-gradient(to right, #2c3135 1px, transparent 1px);
+  background-size: calc(100% / 12) 100%;
+}
+
+.bg-number {
+  font-size: 12rem;
+  line-height: 1;
+  opacity: 0.03;
+  font-weight: 900;
+  pointer-events: none;
+  user-select: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
