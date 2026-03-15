@@ -3,43 +3,32 @@ import { experiences } from "@/lib/data";
 export default function ExperienceSection() {
   return (
     <section
-      className="relative pt-40 border-t border-divider mt-24"
+      className="relative pt-32 border-t border-divider mt-24"
       id="experience"
     >
       <span className="absolute top-8 left-0 bg-number">02</span>
 
-      <div className="flex items-center justify-between mb-24">
-        <h2 className="text-3xl font-black uppercase tracking-tighter relative z-10">
+      <div className="grid grid-cols-12 gap-6 mb-12 items-end border-b border-divider pb-8">
+        <h2 className="col-span-12 md:col-span-5 text-3xl md:text-4xl font-black uppercase tracking-tight relative z-10">
           Experience
         </h2>
-        <div className="h-[1px] flex-grow mx-8 bg-divider" />
-        <span className="text-xs font-bold tracking-widest uppercase opacity-40">
+        <p className="col-span-12 md:col-span-5 text-xs uppercase tracking-[0.24em] text-slate-300/60">
+          Multi-domain timeline across AI, autonomous systems, full-stack, blockchain, and community operations.
+        </p>
+        <span className="col-span-12 md:col-span-2 md:text-right text-[10px] font-bold tracking-[0.24em] uppercase opacity-40">
           Career Timeline
         </span>
       </div>
 
-      {/* Timeline */}
-      <div className="grid grid-cols-12 gap-12 border-l border-divider ml-4">
+      <div className="border-y border-divider">
         {experiences.map((exp, i) => (
-          <div
+          <article
             key={i}
-            className={`col-span-12 grid grid-cols-12 relative pl-12 group ${
-              i < experiences.length - 1 ? "pb-20" : ""
-            }`}
+            className="grid grid-cols-12 gap-x-6 gap-y-3 px-5 py-6 md:px-8 md:py-7 border-b border-divider last:border-b-0"
           >
-            {/* Dot */}
-            <div
-              className={`absolute -left-[5px] top-0 w-2.5 h-2.5 rounded-full transition-all ${
-                exp.active
-                  ? "bg-primary group-hover:scale-150"
-                  : "bg-divider group-hover:bg-primary"
-              }`}
-            />
-
-            {/* Year */}
-            <div className="col-span-12 lg:col-span-2 mb-2 lg:mb-0">
+            <div className="col-span-12 md:col-span-3 lg:col-span-2">
               <span
-                className={`text-xl font-black ${
+                className={`text-sm md:text-base font-black uppercase tracking-[0.08em] ${
                   exp.active ? "text-primary" : "opacity-40"
                 }`}
               >
@@ -47,23 +36,26 @@ export default function ExperienceSection() {
               </span>
             </div>
 
-            {/* Content */}
-            <div className="col-span-12 lg:col-span-6">
-              <h3 className="text-2xl font-bold uppercase tracking-tight mb-4">
+            <div className="col-span-12 md:col-span-6 lg:col-span-7">
+              <h3 className="text-xl md:text-2xl font-black uppercase tracking-tight leading-tight">
                 {exp.title}
               </h3>
-              <p className="opacity-60 leading-relaxed font-light text-lg">
+              <p className="opacity-65 leading-relaxed text-sm md:text-base mt-2">
                 {exp.description}
               </p>
             </div>
 
-            {/* Company */}
-            <div className="col-span-12 lg:col-span-4 lg:text-right mt-2 lg:mt-0">
-              <span className="text-xs font-bold uppercase tracking-[0.2em] opacity-40">
+            <div className="col-span-12 md:col-span-3 lg:col-span-3 md:text-right flex md:block items-center justify-between gap-3">
+              <span className="text-[10px] font-bold uppercase tracking-[0.22em] opacity-50">
                 {exp.company}
               </span>
+              {exp.active && (
+                <span className="inline-flex border border-primary/70 text-primary px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em]">
+                  Active
+                </span>
+              )}
             </div>
-          </div>
+          </article>
         ))}
       </div>
     </section>

@@ -51,15 +51,47 @@ export const projects = [
 
 export const experiences = [
   {
-    period: "2025 — NOW",
-    title: "Community Tech Lead & Founder",
+    period: "Apr 2025 — Present",
+    title: "Community Tech Lead",
     company: "BlockHood",
     description:
-      "Founded and led a blockchain-focused tech community. Built technical infrastructure, managed partnerships, and drove Web3 ecosystem growth from the ground up.",
+      "Built technical infrastructure, managed strategic partnerships, and scaled a blockchain-focused community ecosystem.",
     active: true,
   },
   {
-    period: "2025",
+    period: "Apr 2025 — Present",
+    title: "Founder",
+    company: "BlockHood",
+    description:
+      "Established and directed community strategy, governance, and growth operations from zero to active execution.",
+    active: true,
+  },
+  {
+    period: "Jun 2024 — Present",
+    title: "Discord Community Lead",
+    company: "Venimee Discord Channel",
+    description:
+      "Scaled and managed community operations, moderator workflows, and partnership collaboration for sustained engagement.",
+    active: true,
+  },
+  {
+    period: "Jan 2025 — Dec 2025",
+    title: "Autonomous Drone Solo Programmer - PIMNAS 2025",
+    company: "Veteran Robotics | UPN Veteran Jawa Timur",
+    description:
+      "Engineered a complete ROS2 autonomous drone system, implemented PSO + ORCA navigation, and deployed a VPS-based Next.js control dashboard.",
+    active: false,
+  },
+  {
+    period: "Jan 2025 — Oct 2025",
+    title: "Autonomous Drone (VTOL) Solo Programmer - KRTI 2025",
+    company: "Veteran Robotics | UPN Veteran Jawa Timur",
+    description:
+      "Built end-to-end ROS2 Foxy stack on Jetson Nano, integrated MAVLink plus sensor fusion, and set up secure reverse-tunnel remote ops.",
+    active: false,
+  },
+  {
+    period: "Aug 2025 — Nov 2025",
     title: "AI-Augmented Full Stack Developer",
     company: "Partai Nasional Demokrat",
     description:
@@ -67,31 +99,87 @@ export const experiences = [
     active: false,
   },
   {
-    period: "2025",
-    title: "Solo Flutter & Web Developer",
+    period: "Jul 2025 — Jul 2025",
+    title: "Solo Flutter Developer",
     company: "Pemerintah Kota Surabaya",
     description:
-      "Delivered two production Flutter apps and a full-stack Next.js admin dashboard for the city government within 2-week sprints. Achieved 4.85/5 user satisfaction. Zero crashes in initial production release.",
+      "Delivered two Flutter apps in accelerated 2-week cycles with offline-first architecture, API sync, and 4.8/5 pilot user satisfaction.",
     active: false,
   },
   {
-    period: "2025",
-    title: "Autonomous Drone Solo Programmer",
-    company: "Veteran Robotics | PIMNAS 2025 & KRTI 2025",
+    period: "Jul 2025 — Jul 2025",
+    title: "Solo Full-Stack Web Developer",
+    company: "Pemerintah Kota Surabaya",
     description:
-      "Engineered complete autonomous drone systems (ROS2 + Jetson Nano) with 99%+ collision avoidance accuracy using PSO and ORCA algorithms. Solo-developed full software stack, multi-sensor fusion, and Next.js monitoring dashboard.",
+      "Developed and deployed a secure Next.js + TypeScript admin dashboard with RBAC, MySQL backend, and cross-platform API support.",
     active: false,
   },
   {
-    period: "2025",
-    title: "AI Engineer & Blockchain Developer",
+    period: "Jan 2025 — Jul 2025",
+    title: "Flutter Developer",
+    company: "PT. IGS Indonesia Group",
+    description:
+      "Developed responsive mobile applications for IoT landslide monitoring with real-time sensor visualization and robust state management.",
+    active: false,
+  },
+  {
+    period: "Jan 2025 — Jul 2025",
+    title: "Machine Learning & IOT Developer",
+    company: "PT. IGS Indonesia Group",
+    description:
+      "Built ML + IoT integration workflows for early landslide detection and improved reliability of field monitoring pipelines.",
+    active: false,
+  },
+  {
+    period: "Jan 2025 — May 2025",
+    title: "AI Engineer",
     company: "ArcalisAI",
     description:
-      "Developed and managed GPT/DeepSeek AI systems, fine-tuned models, integrated OpenAI/OpenRouter APIs. Built Solidity smart contracts and Rust-based Solana migration contracts. Led tech team in end-to-end project delivery.",
+      "Developed GPT/DeepSeek-based AI systems, fine-tuned models, and integrated OpenAI plus OpenRouter APIs for production workflows.",
     active: false,
   },
   {
-    period: "2024",
+    period: "Dec 2024 — May 2025",
+    title: "Blockchain Developer",
+    company: "ArcalisAI",
+    description:
+      "Developed Solidity smart contracts and Rust-based Solana migration contracts while leading technical delivery across the project lifecycle.",
+    active: false,
+  },
+  {
+    period: "Dec 2023 — May 2025",
+    title: "Community Moderator",
+    company: "CARV",
+    description:
+      "Managed game events, support tickets, and community operations while maintaining engagement and user support quality.",
+    active: false,
+  },
+  {
+    period: "Dec 2024 — Apr 2025",
+    title: "Community Lead",
+    company: "Seeds",
+    description:
+      "Managed Web3 community partnerships, revenue-sharing collaboration, and ongoing engagement initiatives across social channels.",
+    active: false,
+  },
+  {
+    period: "Dec 2024 — Apr 2025",
+    title: "Digital Marketing Specialist",
+    company: "Seeds",
+    description:
+      "Produced bilingual market content, maintained question-bank operations, and contributed to awareness campaigns and growth initiatives.",
+    active: false,
+  },
+  {
+    period: "Dec 2024 — Feb 2025",
+    title: "Blockchain Developer",
+    company: "Seeds",
+    description:
+      "Built and optimized decentralized marketplace features on Diamante blockchain, including NFT minting, listing, and trading flows.",
+    active: false,
+  },
+  {
+    period: "Aug 2024 — Dec 2024",
     title: "Machine Learning Cohort",
     company: "Bangkit Academy — Google, Tokopedia, Gojek, Traveloka",
     description:
@@ -99,11 +187,67 @@ export const experiences = [
     active: false,
   },
   {
-    period: "2022–2024",
+    period: "Nov 2022 — Nov 2024",
     title: "Autonomous Ship Team President",
     company: "Veteran Robotics | UPN Veteran Jawa Timur",
     description:
       "Led ASV (Autonomous Surface Vehicle) team to 2nd Place at KKCTBN 2023 and KKI 2024 international maritime robotics championships. Collaborated with Puspresnas to advance autonomous maritime technology.",
+    active: false,
+  },
+  {
+    period: "2023 — Apr 2024",
+    title: "Research and Development Staff",
+    company: "BEM Fasilkom UPN Veteran Jawa Timur",
+    description:
+      "Contributed to faculty research and development initiatives focused on student technology capacity building.",
+    active: false,
+  },
+  {
+    period: "2023 — 2024",
+    title: "Event Organizer Chairman - Fasilkom Talk 4",
+    company: "BEM Fasilkom UPN Veteran Jawa Timur",
+    description:
+      "Led end-to-end execution of an offline AI and Data Science seminar to drive technical learning and professional exposure.",
+    active: false,
+  },
+  {
+    period: "2023",
+    title: "Vice Event Coordinator - Loka Karya",
+    company: "BEM Fasilkom UPN Veteran Jawa Timur",
+    description:
+      "Coordinated Python and Machine Learning workshop logistics, communication, and participant experience.",
+    active: false,
+  },
+  {
+    period: "2023",
+    title: "Event Organizer Chairman - Fasilkom Talk 3",
+    company: "BEM Fasilkom UPN Veteran Jawa Timur",
+    description:
+      "Organized online AI and Data Science seminar with cross-participant engagement and knowledge-sharing sessions.",
+    active: false,
+  },
+  {
+    period: "Aug 2022 — Aug 2023",
+    title: "Member",
+    company: "GDSC UPN Veteran Jawa Timur",
+    description:
+      "Participated in developer community programs and collaborative technical learning activities.",
+    active: false,
+  },
+  {
+    period: "May 2021 — Jul 2021",
+    title: "Junior Web Developer",
+    company: "PT Imersa Solusi Teknologi",
+    description:
+      "Contributed to web development delivery for client needs with hands-on implementation and iteration.",
+    active: false,
+  },
+  {
+    period: "May 2021 — Jul 2021",
+    title: "Marketing Staff",
+    company: "PT Imersa Solusi Teknologi",
+    description:
+      "Supported marketing operations and campaign execution for business outreach initiatives.",
     active: false,
   },
 ];

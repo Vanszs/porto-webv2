@@ -2,12 +2,6 @@ import Image from "next/image";
 import { projects } from "@/lib/data";
 
 export default function WorkSection() {
-  const projectLayouts = [
-    "col-span-12 lg:col-span-7",
-    "col-span-12 lg:col-span-5 lg:mt-20",
-    "col-span-12 lg:col-span-8 lg:-mt-10",
-  ];
-
   return (
     <section className="relative pt-24 border-t border-divider" id="work">
       <span className="absolute top-8 left-0 bg-number">01</span>
@@ -25,31 +19,38 @@ export default function WorkSection() {
         </span>
       </div>
 
-      <div className="grid grid-cols-12 gap-x-10 gap-y-14">
+      <div className="space-y-10">
         {projects.map((project, index) => (
           <article
             key={project.id}
-            className={`${projectLayouts[index] ?? "col-span-12 lg:col-span-6"} space-y-5`}
+            className="border border-divider bg-neutral-dark/20"
           >
             <ProjectCard project={project} />
-            <div className="border-t border-divider pt-5">
-              <div className="flex items-start justify-between gap-6">
-                <h3
-                  className={`font-black uppercase tracking-tight leading-tight ${
-                    index === 2 ? "text-xl" : "text-2xl"
-                  }`}
-                >
+            <div className="grid grid-cols-12 gap-6 px-5 py-6 md:px-8 md:py-8 border-t border-divider">
+              <div className="col-span-12 lg:col-span-8">
+                <div className="flex items-center gap-4 mb-3">
+                  <span className="text-[10px] font-bold tracking-[0.22em] uppercase text-slate-300/50">
+                    {String(project.id).padStart(2, "0")}
+                  </span>
+                  <span className="h-px w-12 bg-divider" />
+                  <span className="text-[10px] font-bold tracking-[0.22em] uppercase text-slate-300/50">
+                    Selected Project
+                  </span>
+                </div>
+                <h3 className="font-black uppercase tracking-tight leading-tight text-2xl md:text-3xl">
                   {project.title}
                 </h3>
-                <span className="shrink-0 text-[10px] font-bold tracking-[0.2em] uppercase text-slate-300/50">
-                  {String(project.id).padStart(2, "0")}
-                </span>
+                <p className="opacity-65 text-sm md:text-base mt-3 leading-relaxed max-w-3xl">
+                  {project.subtitle}
+                </p>
               </div>
-              <p className="opacity-60 text-sm mt-2 leading-relaxed max-w-2xl">{project.subtitle}</p>
-              <div className="flex gap-2 flex-wrap mt-4">
+
+              <div className="col-span-12 lg:col-span-4 lg:justify-self-end">
+                <div className="flex gap-2 flex-wrap lg:justify-end">
                 {project.tags.map((tag) => (
                   <Tag key={tag}>{tag}</Tag>
                 ))}
+                </div>
               </div>
             </div>
           </article>
@@ -65,23 +66,18 @@ function ProjectCard({
   project: (typeof projects)[number];
 }) {
   return (
-    <div
-      className={`${project.ratio} bg-neutral-dark border border-divider group overflow-hidden relative`}
-    >
+    <div className="aspect-[16/9] bg-neutral-dark group overflow-hidden relative">
       <Image
         src={project.image}
         alt={project.alt}
         fill
-        className="object-cover opacity-85 group-hover:opacity-100 transition duration-500"
+        className="object-cover opacity-85 group-hover:opacity-100 transition duration-500 group-hover:scale-[1.02]"
         sizes="(max-width: 1024px) 100vw, 60vw"
       />
       {/* Hover overlay */}
       <div className="absolute inset-0 bg-gradient-to-t from-background-dark/80 via-background-dark/20 to-transparent opacity-100" />
-      <div className="absolute top-4 left-4 border border-divider bg-background-dark/85 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-200">
-        Selected Project
-      </div>
-      <div className="absolute bottom-4 right-4 border border-primary/70 bg-background-dark/85 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.2em] text-primary opacity-0 group-hover:opacity-100 transition-opacity">
-        View Project
+      <div className="absolute bottom-4 left-4 border border-divider bg-background-dark/85 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-200">
+        Project {String(project.id).padStart(2, "0")}
       </div>
     </div>
   );
