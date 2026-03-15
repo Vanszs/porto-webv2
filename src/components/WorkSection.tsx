@@ -8,7 +8,7 @@ export default function WorkSection() {
 
       {/* Section header */}
       <div className="grid grid-cols-12 gap-6 mb-14 items-end border-b border-divider pb-8">
-        <h2 className="col-span-12 md:col-span-6 text-3xl md:text-4xl font-black uppercase tracking-tight relative z-10">
+        <h2 className="col-span-12 md:col-span-6 text-2xl md:text-3xl font-black uppercase tracking-tight relative z-10">
           Selected Project
         </h2>
         <p className="col-span-12 md:col-span-4 text-xs uppercase tracking-[0.24em] text-slate-300/60">
