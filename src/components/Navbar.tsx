@@ -23,10 +23,10 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`sticky top-0 z-20 transition-all duration-300 ${
+      className={`sticky top-0 z-40 border-b transition-all duration-300 ${
         isScrolled
-          ? "bg-transparent border-transparent backdrop-blur-0"
-          : "bg-background-dark/90 border-b border-divider backdrop-blur-md"
+          ? "bg-background-dark/95 border-divider backdrop-blur-xl"
+          : "bg-background-dark border-divider/80"
       }`}
     >
       <div className="max-w-[1320px] mx-auto px-6 h-20 flex items-center justify-between">
@@ -39,12 +39,12 @@ export default function Navbar() {
         </div>
 
         {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-10 text-sm font-medium tracking-widest uppercase opacity-70">
+        <div className="hidden md:flex items-center gap-10 text-[11px] font-semibold tracking-[0.24em] uppercase opacity-80">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="hover:text-primary hover:opacity-100 transition-colors"
+              className="border-b border-transparent pb-1 hover:text-primary hover:border-primary hover:opacity-100 transition-all"
             >
               {link.label}
             </a>
@@ -54,7 +54,7 @@ export default function Navbar() {
         {/* CTA */}
         <a
           href={`mailto:${profile.email}`}
-          className="hidden md:inline-flex bg-primary hover:bg-primary/90 text-white px-6 py-2 text-xs font-bold uppercase tracking-widest transition-all"
+          className="hidden md:inline-flex border border-primary text-primary px-6 py-2 text-xs font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-all"
         >
           Contact
         </a>
@@ -98,14 +98,14 @@ export default function Navbar() {
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className="block text-sm font-medium tracking-widest uppercase opacity-70 hover:text-primary hover:opacity-100 transition-colors"
+              className="block text-[11px] font-semibold tracking-[0.24em] uppercase opacity-80 hover:text-primary hover:opacity-100 transition-colors"
             >
               {link.label}
             </a>
           ))}
           <a
             href={`mailto:${profile.email}`}
-            className="inline-flex mt-2 bg-primary text-white px-6 py-2 text-xs font-bold uppercase tracking-widest"
+            className="inline-flex mt-2 border border-primary text-primary px-6 py-2 text-xs font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-all"
           >
             Contact
           </a>
