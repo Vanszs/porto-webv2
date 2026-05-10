@@ -22,7 +22,7 @@ export default function About() {
       style={{ borderBottom: "1px solid var(--border-subtle)" }}
     >
       <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">
-        {/* Left — section label + heading */}
+        {/* Left — section label + heading + landscape image */}
         <div>
           <motion.p
             initial={{ opacity: 0, y: 16 }}
@@ -53,9 +53,78 @@ export default function About() {
             initial={{ scaleX: 0 }}
             animate={inView ? { scaleX: 1 } : {}}
             transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
-            className="mt-10 origin-left"
+            className="mt-8 mb-8 origin-left"
             style={{ height: "1px", backgroundColor: "var(--border)", width: "120px" }}
           />
+
+          {/* Landscape editorial image placeholder */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={inView ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.7, delay: 0.4, ease: "easeOut" }}
+            className="relative overflow-hidden rounded-sm w-full"
+            style={{
+              aspectRatio: "16/9",
+              backgroundColor: "var(--bg-card)",
+              border: "1px solid var(--border-subtle)",
+            }}
+          >
+            {/* Grid texture */}
+            <div
+              className="absolute inset-0"
+              style={{
+                backgroundImage: `
+                  linear-gradient(var(--border-subtle) 1px, transparent 1px),
+                  linear-gradient(90deg, var(--border-subtle) 1px, transparent 1px)
+                `,
+                backgroundSize: "24px 24px",
+                opacity: 0.45,
+              }}
+            />
+            {/* Center content */}
+            <div className="absolute inset-0 flex flex-row items-center justify-center gap-4">
+              <div
+                className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"
+                style={{ backgroundColor: "var(--border)", opacity: 0.6 }}
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  style={{ color: "var(--text-muted)" }}
+                >
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </div>
+              <p
+                className="text-xs tracking-widest uppercase"
+                style={{ color: "var(--text-muted)", letterSpacing: "0.2em" }}
+              >
+                Photo
+              </p>
+            </div>
+            {/* Accent corners */}
+            <div
+              className="absolute top-0 left-0 w-7 h-7"
+              style={{
+                borderTop: "2px solid var(--accent)",
+                borderLeft: "2px solid var(--accent)",
+                opacity: 0.5,
+              }}
+            />
+            <div
+              className="absolute bottom-0 right-0 w-7 h-7"
+              style={{
+                borderBottom: "2px solid var(--accent)",
+                borderRight: "2px solid var(--accent)",
+                opacity: 0.5,
+              }}
+            />
+          </motion.div>
         </div>
 
         {/* Right — bio text + stats */}
@@ -82,7 +151,7 @@ export default function About() {
             style={{ color: "var(--text-secondary)" }}
           >
             I care deeply about systems that are reliable under pressure — drones that
-            don't crash, apps that stay up, AI that actually helps. I've shipped for
+            don&apos;t crash, apps that stay up, AI that actually helps. I&apos;ve shipped for
             government clients, national robotics competitions, and Web3 startups.
           </motion.p>
 
